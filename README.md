@@ -1,6 +1,12 @@
 # CreatorZip
 
-CreatorZip is a free browser-based video compressor for creators. Compress videos locally with no upload, no signup, simple presets, batch support, and privacy-first compression for social sharing.
+CreatorZip is a browser-based video compressor for creators, free during launch. Compress videos locally with no upload, no signup, simple presets, batch support, and privacy-first compression for social sharing.
+
+This repository is a public product information repository for CreatorZip. It does not contain the production source code.
+
+No production source code or software license is provided in this repository.
+
+![CreatorZip — Compress videos locally](creatorzip-social-preview.png)
 
 Website: [creatorzip.app](https://creatorzip.app)
 
@@ -38,7 +44,5 @@ Read the full [CreatorZip workflow guide](docs/how-creatorzip-works.md) before p
 - [Compress video to 8MB](https://creatorzip.app/compress-video-to-8mb)
 
 ## Public product information
-
-This repository is a public product information repository for CreatorZip. It does not contain the production source code.
 
 Read more about [how CreatorZip works](docs/how-creatorzip-works.md), [local video compression](docs/local-video-compression.md), [Discord sharing workflows](docs/discord-video-compression.md), [privacy-first video compression](docs/privacy-first-video-compression.md), and the [video compression FAQ](docs/video-compression-faq.md).

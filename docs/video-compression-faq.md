@@ -2,7 +2,7 @@
 
 ## Is CreatorZip free?
 
-CreatorZip is free during launch while we improve compression quality, performance, and SEO-driven user feedback.
+CreatorZip is free during launch while we improve compression quality and performance based on real-world creator feedback.
 
 ## Are my videos uploaded?
 
